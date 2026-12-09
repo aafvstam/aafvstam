@@ -21,7 +21,7 @@
 </h2>
 
 <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aafvstam&theme=github-compact" alt="Maarten's Activity Graph"/>
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aafvstam&theme=github-compact" alt="Maarten's Activity Graph"/>
 </p>
 
 <p align="center">
